@@ -1,0 +1,20 @@
+@echo off
+echo Starting WeGetAnyStock Scraper...
+echo.
+
+cd scraper
+echo Running scraper...
+python scrape.py
+echo.
+
+echo Cleaning data...
+python clean_data.py
+echo.
+
+echo Copying output.json to React public folder...
+copy output.json ..\react-ui\react-ui\public\output.json
+echo.
+
+echo Done! You can now run the React app with: cd react-ui\react-ui && npm start
+pause
+

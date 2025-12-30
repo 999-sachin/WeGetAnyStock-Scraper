@@ -1,0 +1,1042 @@
+[
+  {
+    "original_name": "PMP £1.25 Coca Cola 330ml can",
+    "cleaned_name": "Coca Cola 330Ml",
+    "brand": "Coca Cola",
+    "multipack": null,
+    "slug": "coca-cola-330ml",
+    "price": "£1.25",
+    "volume_weight": "330ml",
+    "image": ""
+  },
+  {
+    "original_name": "PM £1.50 Pepsi Max 330ml bottle",
+    "cleaned_name": "Pepsi Max 330Ml",
+    "brand": "Pepsi",
+    "multipack": null,
+    "slug": "pepsi-max-330ml",
+    "price": "£1.50",
+    "volume_weight": "330ml",
+    "image": ""
+  },
+  {
+    "original_name": "Red Bull Energy Drink 250ml 4 pack",
+    "cleaned_name": "Red Bull Energy Drink 250Ml 4",
+    "brand": "Red Bull",
+    "multipack": "4 pack",
+    "slug": "red-bull-energy-drink-250ml-4",
+    "price": "£4.99",
+    "volume_weight": "250ml",
+    "image": ""
+  },
+  {
+    "original_name": "PM £2.00 Walkers Crisps Ready Salted 150g bag",
+    "cleaned_name": "Walkers Crisps Ready Salted 150G Bag",
+    "brand": "Walkers",
+    "multipack": null,
+    "slug": "walkers-crisps-ready-salted-150g-bag",
+    "price": "£2.00",
+    "volume_weight": "150g",
+    "image": ""
+  },
+  {
+    "original_name": "Lucozade Original 500ml bottle",
+    "cleaned_name": "Lucozade Original 500Ml",
+    "brand": "Lucozade",
+    "multipack": null,
+    "slug": "lucozade-original-500ml",
+    "price": "£1.50",
+    "volume_weight": "500ml",
+    "image": ""
+  },
+  {
+    "original_name": "6x250ml Fanta Orange multipack",
+    "cleaned_name": "6X250Ml Fanta Orange Multipack",
+    "brand": "Fanta",
+    "multipack": "6x250ml",
+    "slug": "6x250ml-fanta-orange-multipack",
+    "price": "£3.99",
+    "volume_weight": "250ml",
+    "image": ""
+  },
+  {
+    "original_name": "Cadbury Dairy Milk 200g bar",
+    "cleaned_name": "Cadbury Dairy Milk 200G",
+    "brand": "Dairy Milk",
+    "multipack": null,
+    "slug": "cadbury-dairy-milk-200g",
+    "price": "£2.50",
+    "volume_weight": "200g",
+    "image": ""
+  },
+  {
+    "original_name": "Pepsi Max 2l bottle",
+    "cleaned_name": "Pepsi Max 2L",
+    "brand": "Pepsi",
+    "multipack": null,
+    "slug": "pepsi-max-2l",
+    "price": "£1.75",
+    "volume_weight": "2l",
+    "image": ""
+  },
+  {
+    "original_name": "Monster Energy 500ml can",
+    "cleaned_name": "Monster Energy 500Ml",
+    "brand": "Monster",
+    "multipack": null,
+    "slug": "monster-energy-500ml",
+    "price": "£1.99",
+    "volume_weight": "500ml",
+    "image": ""
+  },
+  {
+    "original_name": "PMP £1.20 Sprite 330ml can",
+    "cleaned_name": "Sprite 330Ml",
+    "brand": "Sprite",
+    "multipack": null,
+    "slug": "sprite-330ml",
+    "price": "£1.20",
+    "volume_weight": "330ml",
+    "image": ""
+  },
+  {
+    "original_name": "Walkers Salt & Vinegar 150g bag",
+    "cleaned_name": "Walkers Salt & Vinegar 150G Bag",
+    "brand": "Walkers",
+    "multipack": null,
+    "slug": "walkers-salt-vinegar-150g-bag",
+    "price": "£2.00",
+    "volume_weight": "150g",
+    "image": ""
+  },
+  {
+    "original_name": "PM £1.80 7UP 330ml bottle",
+    "cleaned_name": "7UP 330Ml",
+    "brand": "7UP",
+    "multipack": null,
+    "slug": "7up-330ml",
+    "price": "£1.80",
+    "volume_weight": "330ml",
+    "image": ""
+  },
+  {
+    "original_name": "Tropicana Orange Juice 1l carton",
+    "cleaned_name": "Tropicana Orange Juice 1L Carton",
+    "brand": "Tropicana",
+    "multipack": null,
+    "slug": "tropicana-orange-juice-1l-carton",
+    "price": "£2.50",
+    "volume_weight": "1l",
+    "image": ""
+  },
+  {
+    "original_name": "Mars Bar 51g bar",
+    "cleaned_name": "Mars 51G",
+    "brand": "Mars",
+    "multipack": null,
+    "slug": "mars-51g",
+    "price": "£0.80",
+    "volume_weight": "51g",
+    "image": ""
+  },
+  {
+    "original_name": "Snickers 51g bar",
+    "cleaned_name": "Snickers 51G",
+    "brand": "Snickers",
+    "multipack": null,
+    "slug": "snickers-51g",
+    "price": "£0.80",
+    "volume_weight": "51g",
+    "image": ""
+  },
+  {
+    "original_name": "Twix 50g bar",
+    "cleaned_name": "Twix 50G",
+    "brand": "Twix",
+    "multipack": null,
+    "slug": "twix-50g",
+    "price": "£0.80",
+    "volume_weight": "50g",
+    "image": ""
+  },
+  {
+    "original_name": "Kit Kat 4 Finger 45g bar",
+    "cleaned_name": "Kit Kat 4 Finger 45G",
+    "brand": "Kit Kat",
+    "multipack": null,
+    "slug": "kit-kat-4-finger-45g",
+    "price": "£0.75",
+    "volume_weight": "45g",
+    "image": ""
+  },
+  {
+    "original_name": "PMP £1.30 Dr Pepper 330ml can",
+    "cleaned_name": "Dr Pepper 330Ml",
+    "brand": "Dr Pepper",
+    "multipack": null,
+    "slug": "dr-pepper-330ml",
+    "price": "£1.30",
+    "volume_weight": "330ml",
+    "image": ""
+  },
+  {
+    "original_name": "Mountain Dew 500ml bottle",
+    "cleaned_name": "Mountain Dew 500Ml",
+    "brand": "Mountain Dew",
+    "multipack": null,
+    "slug": "mountain-dew-500ml",
+    "price": "£1.60",
+    "volume_weight": "500ml",
+    "image": ""
+  },
+  {
+    "original_name": "Ribena Blackcurrant 500ml bottle",
+    "cleaned_name": "Ribena Blackcurrant 500Ml",
+    "brand": "Ribena",
+    "multipack": null,
+    "slug": "ribena-blackcurrant-500ml",
+    "price": "£1.40",
+    "volume_weight": "500ml",
+    "image": ""
+  },
+  {
+    "original_name": "Robinsons Orange Squash 1l bottle",
+    "cleaned_name": "Robinsons Orange Squash 1L",
+    "brand": "Robinsons",
+    "multipack": null,
+    "slug": "robinsons-orange-squash-1l",
+    "price": "£2.20",
+    "volume_weight": "1l",
+    "image": ""
+  },
+  {
+    "original_name": "Innocent Smoothie 250ml bottle",
+    "cleaned_name": "Innocent Smoothie 250Ml",
+    "brand": "Innocent",
+    "multipack": null,
+    "slug": "innocent-smoothie-250ml",
+    "price": "£2.00",
+    "volume_weight": "250ml",
+    "image": ""
+  },
+  {
+    "original_name": "Tango Orange 500ml bottle",
+    "cleaned_name": "Tango Orange 500Ml",
+    "brand": "Tango",
+    "multipack": null,
+    "slug": "tango-orange-500ml",
+    "price": "£1.30",
+    "volume_weight": "500ml",
+    "image": ""
+  },
+  {
+    "original_name": "Lilt 330ml can",
+    "cleaned_name": "Lilt 330Ml",
+    "brand": "Lilt",
+    "multipack": null,
+    "slug": "lilt-330ml",
+    "price": "£1.25",
+    "volume_weight": "330ml",
+    "image": ""
+  },
+  {
+    "original_name": "Oasis Summer Fruits 500ml bottle",
+    "cleaned_name": "Oasis Summer Fruits 500Ml",
+    "brand": "Oasis",
+    "multipack": null,
+    "slug": "oasis-summer-fruits-500ml",
+    "price": "£1.40",
+    "volume_weight": "500ml",
+    "image": ""
+  },
+  {
+    "original_name": "Capri-Sun Orange 200ml pack",
+    "cleaned_name": "Capri-Sun Orange 200Ml",
+    "brand": "Capri-Sun",
+    "multipack": null,
+    "slug": "capri-sun-orange-200ml",
+    "price": "£0.60",
+    "volume_weight": "200ml",
+    "image": ""
+  },
+  {
+    "original_name": "Vimto 500ml bottle",
+    "cleaned_name": "Vimto 500Ml",
+    "brand": "Vimto",
+    "multipack": null,
+    "slug": "vimto-500ml",
+    "price": "£1.30",
+    "volume_weight": "500ml",
+    "image": ""
+  },
+  {
+    "original_name": "Irn-Bru 500ml bottle",
+    "cleaned_name": "Irn-Bru 500Ml",
+    "brand": "Irn-Bru",
+    "multipack": null,
+    "slug": "irn-bru-500ml",
+    "price": "£1.35",
+    "volume_weight": "500ml",
+    "image": ""
+  },
+  {
+    "original_name": "Haribo Starmix 200g bag",
+    "cleaned_name": "Haribo Starmix 200G Bag",
+    "brand": "Haribo",
+    "multipack": null,
+    "slug": "haribo-starmix-200g-bag",
+    "price": "£1.50",
+    "volume_weight": "200g",
+    "image": ""
+  },
+  {
+    "original_name": "Walkers Cheese & Onion 150g bag",
+    "cleaned_name": "Walkers Cheese & Onion 150G Bag",
+    "brand": "Walkers",
+    "multipack": null,
+    "slug": "walkers-cheese-onion-150g-bag",
+    "price": "£2.00",
+    "volume_weight": "150g",
+    "image": ""
+  },
+  {
+    "original_name": "McVitie's Digestive 400g pack",
+    "cleaned_name": "McVitie's Digestive 400G",
+    "brand": "McVitie's",
+    "multipack": null,
+    "slug": "mcvities-digestive-400g",
+    "price": "£1.80",
+    "volume_weight": "400g",
+    "image": ""
+  },
+  {
+    "original_name": "Oreo Original 154g pack",
+    "cleaned_name": "Oreo Original 154G",
+    "brand": "Oreo",
+    "multipack": null,
+    "slug": "oreo-original-154g",
+    "price": "£1.60",
+    "volume_weight": "154g",
+    "image": ""
+  },
+  {
+    "original_name": "Doritos Nacho Cheese 150g bag",
+    "cleaned_name": "Doritos Nacho Cheese 150G Bag",
+    "brand": "Doritos",
+    "multipack": null,
+    "slug": "doritos-nacho-cheese-150g-bag",
+    "price": "£2.20",
+    "volume_weight": "150g",
+    "image": ""
+  },
+  {
+    "original_name": "Pringles Original 200g tube",
+    "cleaned_name": "Pringles Original 200G Tube",
+    "brand": "Pringles",
+    "multipack": null,
+    "slug": "pringles-original-200g-tube",
+    "price": "£2.50",
+    "volume_weight": "200g",
+    "image": ""
+  },
+  {
+    "original_name": "Lay's Classic 150g bag",
+    "cleaned_name": "Lay's Classic 150G Bag",
+    "brand": "Lay's",
+    "multipack": null,
+    "slug": "lays-classic-150g-bag",
+    "price": "£2.00",
+    "volume_weight": "150g",
+    "image": ""
+  },
+  {
+    "original_name": "Kellogg's Corn Flakes 500g box",
+    "cleaned_name": "Kellogg's Corn Flakes 500G Box",
+    "brand": "Kellogg's",
+    "multipack": null,
+    "slug": "kelloggs-corn-flakes-500g-box",
+    "price": "£2.80",
+    "volume_weight": "500g",
+    "image": ""
+  },
+  {
+    "original_name": "Weetabix Original 24 pack",
+    "cleaned_name": "Weetabix Original 24",
+    "brand": "Weetabix",
+    "multipack": "24 pack",
+    "slug": "weetabix-original-24",
+    "price": "£3.50",
+    "volume_weight": "",
+    "image": ""
+  },
+  {
+    "original_name": "Heinz Baked Beans 415g can",
+    "cleaned_name": "Heinz Baked Beans 415G",
+    "brand": "Heinz",
+    "multipack": null,
+    "slug": "heinz-baked-beans-415g",
+    "price": "£0.85",
+    "volume_weight": "415g",
+    "image": ""
+  },
+  {
+    "original_name": "Branston Pickle 360g jar",
+    "cleaned_name": "Branston Pickle 360G Jar",
+    "brand": "Branston",
+    "multipack": null,
+    "slug": "branston-pickle-360g-jar",
+    "price": "£2.20",
+    "volume_weight": "360g",
+    "image": ""
+  },
+  {
+    "original_name": "HP Brown Sauce 255g bottle",
+    "cleaned_name": "HP Brown Sauce 255G",
+    "brand": "HP",
+    "multipack": null,
+    "slug": "hp-brown-sauce-255g",
+    "price": "£2.00",
+    "volume_weight": "255g",
+    "image": ""
+  },
+  {
+    "original_name": "Marmite 250g jar",
+    "cleaned_name": "Marmite 250G Jar",
+    "brand": "Marmite",
+    "multipack": null,
+    "slug": "marmite-250g-jar",
+    "price": "£3.00",
+    "volume_weight": "250g",
+    "image": ""
+  },
+  {
+    "original_name": "Nutella 400g jar",
+    "cleaned_name": "Nutella 400G Jar",
+    "brand": "Nutella",
+    "multipack": null,
+    "slug": "nutella-400g-jar",
+    "price": "£3.50",
+    "volume_weight": "400g",
+    "image": ""
+  },
+  {
+    "original_name": "Ferrero Rocher 200g box",
+    "cleaned_name": "Ferrero Rocher 200G Box",
+    "brand": "Ferrero Rocher",
+    "multipack": null,
+    "slug": "ferrero-rocher-200g-box",
+    "price": "£4.50",
+    "volume_weight": "200g",
+    "image": ""
+  },
+  {
+    "original_name": "Lindt Excellence 100g bar",
+    "cleaned_name": "Lindt Excellence 100G",
+    "brand": "Lindt",
+    "multipack": null,
+    "slug": "lindt-excellence-100g",
+    "price": "£2.80",
+    "volume_weight": "100g",
+    "image": ""
+  },
+  {
+    "original_name": "Galaxy Smooth Milk 100g bar",
+    "cleaned_name": "Galaxy Smooth Milk 100G",
+    "brand": "Galaxy",
+    "multipack": null,
+    "slug": "galaxy-smooth-milk-100g",
+    "price": "£1.50",
+    "volume_weight": "100g",
+    "image": ""
+  },
+  {
+    "original_name": "Cadbury Dairy Milk 180g bar",
+    "cleaned_name": "Cadbury Dairy Milk 180G",
+    "brand": "Dairy Milk",
+    "multipack": null,
+    "slug": "cadbury-dairy-milk-180g",
+    "price": "£2.20",
+    "volume_weight": "180g",
+    "image": ""
+  },
+  {
+    "original_name": "Milky Way 58g bar",
+    "cleaned_name": "Milky Way 58G",
+    "brand": "Milky Way",
+    "multipack": null,
+    "slug": "milky-way-58g",
+    "price": "£0.75",
+    "volume_weight": "58g",
+    "image": ""
+  },
+  {
+    "original_name": "Bounty 57g bar",
+    "cleaned_name": "Bounty 57G",
+    "brand": "Bounty",
+    "multipack": null,
+    "slug": "bounty-57g",
+    "price": "£0.80",
+    "volume_weight": "57g",
+    "image": ""
+  },
+  {
+    "original_name": "Wispa 39g bar",
+    "cleaned_name": "Wispa 39G",
+    "brand": "Wispa",
+    "multipack": null,
+    "slug": "wispa-39g",
+    "price": "£0.70",
+    "volume_weight": "39g",
+    "image": ""
+  },
+  {
+    "original_name": "Crunchie 40g bar",
+    "cleaned_name": "Crunchie 40G",
+    "brand": "Crunchie",
+    "multipack": null,
+    "slug": "crunchie-40g",
+    "price": "£0.75",
+    "volume_weight": "40g",
+    "image": ""
+  },
+  {
+    "original_name": "Aero Mint 42g bar",
+    "cleaned_name": "Aero Mint 42G",
+    "brand": "Aero",
+    "multipack": null,
+    "slug": "aero-mint-42g",
+    "price": "£0.75",
+    "volume_weight": "42g",
+    "image": ""
+  },
+  {
+    "original_name": "Yorkie 61g bar",
+    "cleaned_name": "Yorkie 61G",
+    "brand": "Yorkie",
+    "multipack": null,
+    "slug": "yorkie-61g",
+    "price": "£0.85",
+    "volume_weight": "61g",
+    "image": ""
+  },
+  {
+    "original_name": "Terry's Chocolate Orange 157g",
+    "cleaned_name": "Terry's Chocolate Orange 157G",
+    "brand": "Terry's Chocolate Orange",
+    "multipack": null,
+    "slug": "terrys-chocolate-orange-157g",
+    "price": "£3.00",
+    "volume_weight": "157g",
+    "image": ""
+  },
+  {
+    "original_name": "Quality Street 600g tin",
+    "cleaned_name": "Quality Street 600G Tin",
+    "brand": "Quality Street",
+    "multipack": null,
+    "slug": "quality-street-600g-tin",
+    "price": "£5.00",
+    "volume_weight": "600g",
+    "image": ""
+  },
+  {
+    "original_name": "Heroes 600g box",
+    "cleaned_name": "Heroes 600G Box",
+    "brand": "Heroes",
+    "multipack": null,
+    "slug": "heroes-600g-box",
+    "price": "£5.00",
+    "volume_weight": "600g",
+    "image": ""
+  },
+  {
+    "original_name": "Celebrations 600g box",
+    "cleaned_name": "Celebrations 600G Box",
+    "brand": "Celebrations",
+    "multipack": null,
+    "slug": "celebrations-600g-box",
+    "price": "£5.00",
+    "volume_weight": "600g",
+    "image": ""
+  },
+  {
+    "original_name": "Roses 600g tin",
+    "cleaned_name": "Roses 600G Tin",
+    "brand": "Roses",
+    "multipack": null,
+    "slug": "roses-600g-tin",
+    "price": "£5.00",
+    "volume_weight": "600g",
+    "image": ""
+  },
+  {
+    "original_name": "Toblerone 100g bar",
+    "cleaned_name": "Toblerone 100G",
+    "brand": "Toblerone",
+    "multipack": null,
+    "slug": "toblerone-100g",
+    "price": "£2.50",
+    "volume_weight": "100g",
+    "image": ""
+  },
+  {
+    "original_name": "Ben & Jerry's Cookie Dough 500ml tub",
+    "cleaned_name": "Ben & Jerry's Cookie Dough 500Ml Tub",
+    "brand": "Ben & Jerry's",
+    "multipack": null,
+    "slug": "ben-jerrys-cookie-dough-500ml-tub",
+    "price": "£5.50",
+    "volume_weight": "500ml",
+    "image": ""
+  },
+  {
+    "original_name": "Häagen-Dazs Vanilla 500ml tub",
+    "cleaned_name": "Häagen-Dazs Vanilla 500Ml Tub",
+    "brand": "Häagen-Dazs",
+    "multipack": null,
+    "slug": "häagen-dazs-vanilla-500ml-tub",
+    "price": "£5.00",
+    "volume_weight": "500ml",
+    "image": ""
+  },
+  {
+    "original_name": "Magnum Classic 3 pack",
+    "cleaned_name": "Magnum Classic 3",
+    "brand": "Magnum",
+    "multipack": "3 pack",
+    "slug": "magnum-classic-3",
+    "price": "£3.50",
+    "volume_weight": "",
+    "image": ""
+  },
+  {
+    "original_name": "Cornetto Strawberry 6 pack",
+    "cleaned_name": "Cornetto Strawberry 6",
+    "brand": "Cornetto",
+    "multipack": "6 pack",
+    "slug": "cornetto-strawberry-6",
+    "price": "£3.00",
+    "volume_weight": "",
+    "image": ""
+  },
+  {
+    "original_name": "Solero Exotic 4 pack",
+    "cleaned_name": "Solero Exotic 4",
+    "brand": "Solero",
+    "multipack": "4 pack",
+    "slug": "solero-exotic-4",
+    "price": "£2.50",
+    "volume_weight": "",
+    "image": ""
+  },
+  {
+    "original_name": "Carte D'Or Vanilla 500ml tub",
+    "cleaned_name": "Carte D'Or Vanilla 500Ml Tub",
+    "brand": "Carte D'Or",
+    "multipack": null,
+    "slug": "carte-dor-vanilla-500ml-tub",
+    "price": "£3.50",
+    "volume_weight": "500ml",
+    "image": ""
+  },
+  {
+    "original_name": "PMP £1.15 Coca Cola Zero 330ml can",
+    "cleaned_name": "Coca Cola Zero 330Ml",
+    "brand": "Coca Cola",
+    "multipack": null,
+    "slug": "coca-cola-zero-330ml",
+    "price": "£1.15",
+    "volume_weight": "330ml",
+    "image": ""
+  },
+  {
+    "original_name": "Pepsi 2l bottle",
+    "cleaned_name": "Pepsi 2L",
+    "brand": "Pepsi",
+    "multipack": null,
+    "slug": "pepsi-2l",
+    "price": "£1.80",
+    "volume_weight": "2l",
+    "image": ""
+  },
+  {
+    "original_name": "Fanta Lemon 500ml bottle",
+    "cleaned_name": "Fanta Lemon 500Ml",
+    "brand": "Fanta",
+    "multipack": null,
+    "slug": "fanta-lemon-500ml",
+    "price": "£1.30",
+    "volume_weight": "500ml",
+    "image": ""
+  },
+  {
+    "original_name": "Sprite Zero 330ml can",
+    "cleaned_name": "Sprite Zero 330Ml",
+    "brand": "Sprite",
+    "multipack": null,
+    "slug": "sprite-zero-330ml",
+    "price": "£1.20",
+    "volume_weight": "330ml",
+    "image": ""
+  },
+  {
+    "original_name": "12x330ml Coca Cola multipack",
+    "cleaned_name": "12X330Ml Coca Cola Multipack",
+    "brand": "Coca Cola",
+    "multipack": "12x330ml",
+    "slug": "12x330ml-coca-cola-multipack",
+    "price": "£8.99",
+    "volume_weight": "330ml",
+    "image": ""
+  },
+  {
+    "original_name": "8x500ml Pepsi Max multipack",
+    "cleaned_name": "8X500Ml Pepsi Max Multipack",
+    "brand": "Pepsi",
+    "multipack": "8x500ml",
+    "slug": "8x500ml-pepsi-max-multipack",
+    "price": "£6.99",
+    "volume_weight": "500ml",
+    "image": ""
+  },
+  {
+    "original_name": "Walkers Prawn Cocktail 150g bag",
+    "cleaned_name": "Walkers Prawn Cocktail 150G Bag",
+    "brand": "Walkers",
+    "multipack": null,
+    "slug": "walkers-prawn-cocktail-150g-bag",
+    "price": "£2.00",
+    "volume_weight": "150g",
+    "image": ""
+  },
+  {
+    "original_name": "Walkers Smoky Bacon 150g bag",
+    "cleaned_name": "Walkers Smoky Bacon 150G Bag",
+    "brand": "Walkers",
+    "multipack": null,
+    "slug": "walkers-smoky-bacon-150g-bag",
+    "price": "£2.00",
+    "volume_weight": "150g",
+    "image": ""
+  },
+  {
+    "original_name": "Walkers Worcester Sauce 150g bag",
+    "cleaned_name": "Walkers Worcester Sauce 150G Bag",
+    "brand": "Walkers",
+    "multipack": null,
+    "slug": "walkers-worcester-sauce-150g-bag",
+    "price": "£2.00",
+    "volume_weight": "150g",
+    "image": ""
+  },
+  {
+    "original_name": "Doritos Cool Original 150g bag",
+    "cleaned_name": "Doritos Cool Original 150G Bag",
+    "brand": "Doritos",
+    "multipack": null,
+    "slug": "doritos-cool-original-150g-bag",
+    "price": "£2.20",
+    "volume_weight": "150g",
+    "image": ""
+  },
+  {
+    "original_name": "Pringles Sour Cream & Onion 200g tube",
+    "cleaned_name": "Pringles Sour Cream & Onion 200G Tube",
+    "brand": "Pringles",
+    "multipack": null,
+    "slug": "pringles-sour-cream-onion-200g-tube",
+    "price": "£2.50",
+    "volume_weight": "200g",
+    "image": ""
+  },
+  {
+    "original_name": "Pringles Salt & Vinegar 200g tube",
+    "cleaned_name": "Pringles Salt & Vinegar 200G Tube",
+    "brand": "Pringles",
+    "multipack": null,
+    "slug": "pringles-salt-vinegar-200g-tube",
+    "price": "£2.50",
+    "volume_weight": "200g",
+    "image": ""
+  },
+  {
+    "original_name": "Cadbury Twirl 43g bar",
+    "cleaned_name": "Cadbury Twirl 43G",
+    "brand": "Cadbury",
+    "multipack": null,
+    "slug": "cadbury-twirl-43g",
+    "price": "£0.75",
+    "volume_weight": "43g",
+    "image": ""
+  },
+  {
+    "original_name": "Cadbury Flake 32g bar",
+    "cleaned_name": "Cadbury Flake 32G",
+    "brand": "Cadbury",
+    "multipack": null,
+    "slug": "cadbury-flake-32g",
+    "price": "£0.70",
+    "volume_weight": "32g",
+    "image": ""
+  },
+  {
+    "original_name": "Nestle Kit Kat Chunky 48g bar",
+    "cleaned_name": "Nestle Kit Kat Chunky 48G",
+    "brand": "Kit Kat",
+    "multipack": null,
+    "slug": "nestle-kit-kat-chunky-48g",
+    "price": "£0.85",
+    "volume_weight": "48g",
+    "image": ""
+  },
+  {
+    "original_name": "Nestle Aero Mint Bubbles 40g bar",
+    "cleaned_name": "Nestle Aero Mint Bubbles 40G",
+    "brand": "Nestle",
+    "multipack": null,
+    "slug": "nestle-aero-mint-bubbles-40g",
+    "price": "£0.75",
+    "volume_weight": "40g",
+    "image": ""
+  },
+  {
+    "original_name": "PM £1.40 Tropicana Apple Juice 1l carton",
+    "cleaned_name": "Tropicana Apple Juice 1L Carton",
+    "brand": "Tropicana",
+    "multipack": null,
+    "slug": "tropicana-apple-juice-1l-carton",
+    "price": "£1.40",
+    "volume_weight": "1l",
+    "image": ""
+  },
+  {
+    "original_name": "Innocent Apple Juice 1l carton",
+    "cleaned_name": "Innocent Apple Juice 1L Carton",
+    "brand": "Innocent",
+    "multipack": null,
+    "slug": "innocent-apple-juice-1l-carton",
+    "price": "£2.50",
+    "volume_weight": "1l",
+    "image": ""
+  },
+  {
+    "original_name": "Robinsons Lemon Squash 1l bottle",
+    "cleaned_name": "Robinsons Lemon Squash 1L",
+    "brand": "Robinsons",
+    "multipack": null,
+    "slug": "robinsons-lemon-squash-1l",
+    "price": "£2.20",
+    "volume_weight": "1l",
+    "image": ""
+  },
+  {
+    "original_name": "Ribena Light 500ml bottle",
+    "cleaned_name": "Ribena Light 500Ml",
+    "brand": "Ribena",
+    "multipack": null,
+    "slug": "ribena-light-500ml",
+    "price": "£1.40",
+    "volume_weight": "500ml",
+    "image": ""
+  },
+  {
+    "original_name": "Lucozade Sport Orange 500ml bottle",
+    "cleaned_name": "Lucozade Sport Orange 500Ml",
+    "brand": "Lucozade",
+    "multipack": null,
+    "slug": "lucozade-sport-orange-500ml",
+    "price": "£1.60",
+    "volume_weight": "500ml",
+    "image": ""
+  },
+  {
+    "original_name": "Monster Energy Ultra 500ml can",
+    "cleaned_name": "Monster Energy Ultra 500Ml",
+    "brand": "Monster",
+    "multipack": null,
+    "slug": "monster-energy-ultra-500ml",
+    "price": "£1.99",
+    "volume_weight": "500ml",
+    "image": ""
+  },
+  {
+    "original_name": "Red Bull Sugarfree 250ml can",
+    "cleaned_name": "Red Bull Sugarfree 250Ml",
+    "brand": "Red Bull",
+    "multipack": null,
+    "slug": "red-bull-sugarfree-250ml",
+    "price": "£1.50",
+    "volume_weight": "250ml",
+    "image": ""
+  },
+  {
+    "original_name": "Haribo Tangfastics 200g bag",
+    "cleaned_name": "Haribo Tangfastics 200G Bag",
+    "brand": "Haribo",
+    "multipack": null,
+    "slug": "haribo-tangfastics-200g-bag",
+    "price": "£1.50",
+    "volume_weight": "200g",
+    "image": ""
+  },
+  {
+    "original_name": "Haribo Goldbears 200g bag",
+    "cleaned_name": "Haribo Goldbears 200G Bag",
+    "brand": "Haribo",
+    "multipack": null,
+    "slug": "haribo-goldbears-200g-bag",
+    "price": "£1.50",
+    "volume_weight": "200g",
+    "image": ""
+  },
+  {
+    "original_name": "McVitie's Jaffa Cakes 10 pack",
+    "cleaned_name": "McVitie's Jaffa Cakes 10",
+    "brand": "McVitie's",
+    "multipack": "10 pack",
+    "slug": "mcvities-jaffa-cakes-10",
+    "price": "£1.20",
+    "volume_weight": "",
+    "image": ""
+  },
+  {
+    "original_name": "Oreo Double Stuf 154g pack",
+    "cleaned_name": "Oreo Double Stuf 154G",
+    "brand": "Oreo",
+    "multipack": null,
+    "slug": "oreo-double-stuf-154g",
+    "price": "£1.60",
+    "volume_weight": "154g",
+    "image": ""
+  },
+  {
+    "original_name": "Kellogg's Frosties 500g box",
+    "cleaned_name": "Kellogg's Frosties 500G Box",
+    "brand": "Kellogg's",
+    "multipack": null,
+    "slug": "kelloggs-frosties-500g-box",
+    "price": "£2.80",
+    "volume_weight": "500g",
+    "image": ""
+  },
+  {
+    "original_name": "Kellogg's Rice Krispies 500g box",
+    "cleaned_name": "Kellogg's Rice Krispies 500G Box",
+    "brand": "Kellogg's",
+    "multipack": null,
+    "slug": "kelloggs-rice-krispies-500g-box",
+    "price": "£2.80",
+    "volume_weight": "500g",
+    "image": ""
+  },
+  {
+    "original_name": "Heinz Tomato Ketchup 460g bottle",
+    "cleaned_name": "Heinz Tomato Ketchup 460G",
+    "brand": "Heinz",
+    "multipack": null,
+    "slug": "heinz-tomato-ketchup-460g",
+    "price": "£2.00",
+    "volume_weight": "460g",
+    "image": ""
+  },
+  {
+    "original_name": "Heinz Baked Beans 4 pack",
+    "cleaned_name": "Heinz Baked Beans 4",
+    "brand": "Heinz",
+    "multipack": "4 pack",
+    "slug": "heinz-baked-beans-4",
+    "price": "£3.00",
+    "volume_weight": "415g",
+    "image": ""
+  },
+  {
+    "original_name": "Nutella & Go 176g pack",
+    "cleaned_name": "Nutella & Go 176G",
+    "brand": "Nutella",
+    "multipack": null,
+    "slug": "nutella-go-176g",
+    "price": "£1.50",
+    "volume_weight": "176g",
+    "image": ""
+  },
+  {
+    "original_name": "Ferrero Rocher 16 pack",
+    "cleaned_name": "Ferrero Rocher 16",
+    "brand": "Ferrero Rocher",
+    "multipack": "16 pack",
+    "slug": "ferrero-rocher-16",
+    "price": "£4.50",
+    "volume_weight": "200g",
+    "image": ""
+  },
+  {
+    "original_name": "Lindt Lindor Milk 200g box",
+    "cleaned_name": "Lindt Lindor Milk 200G Box",
+    "brand": "Lindt",
+    "multipack": null,
+    "slug": "lindt-lindor-milk-200g-box",
+    "price": "£4.00",
+    "volume_weight": "200g",
+    "image": ""
+  },
+  {
+    "original_name": "Galaxy Caramel 100g bar",
+    "cleaned_name": "Galaxy Caramel 100G",
+    "brand": "Galaxy",
+    "multipack": null,
+    "slug": "galaxy-caramel-100g",
+    "price": "£1.50",
+    "volume_weight": "100g",
+    "image": ""
+  },
+  {
+    "original_name": "Cadbury Crunchie 40g bar",
+    "cleaned_name": "Cadbury Crunchie 40G",
+    "brand": "Crunchie",
+    "multipack": null,
+    "slug": "cadbury-crunchie-40g",
+    "price": "£0.75",
+    "volume_weight": "40g",
+    "image": ""
+  },
+  {
+    "original_name": "Ben & Jerry's Phish Food 500ml tub",
+    "cleaned_name": "Ben & Jerry's Phish Food 500Ml Tub",
+    "brand": "Ben & Jerry's",
+    "multipack": null,
+    "slug": "ben-jerrys-phish-food-500ml-tub",
+    "price": "£5.50",
+    "volume_weight": "500ml",
+    "image": ""
+  },
+  {
+    "original_name": "Häagen-Dazs Cookies & Cream 500ml tub",
+    "cleaned_name": "Häagen-Dazs Cookies & Cream 500Ml Tub",
+    "brand": "Häagen-Dazs",
+    "multipack": null,
+    "slug": "häagen-dazs-cookies-cream-500ml-tub",
+    "price": "£5.00",
+    "volume_weight": "500ml",
+    "image": ""
+  },
+  {
+    "original_name": "Magnum Double Caramel 3 pack",
+    "cleaned_name": "Magnum Double Caramel 3",
+    "brand": "Magnum",
+    "multipack": "3 pack",
+    "slug": "magnum-double-caramel-3",
+    "price": "£3.50",
+    "volume_weight": "",
+    "image": ""
+  },
+  {
+    "original_name": "Cornetto Chocolate 6 pack",
+    "cleaned_name": "Cornetto Chocolate 6",
+    "brand": "Cornetto",
+    "multipack": "6 pack",
+    "slug": "cornetto-chocolate-6",
+    "price": "£3.00",
+    "volume_weight": "",
+    "image": ""
+  }
+]

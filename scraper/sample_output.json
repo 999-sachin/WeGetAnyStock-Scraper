@@ -1,0 +1,83 @@
+[
+  {
+    "original_name": "PMP £1.25 Coca Cola 330ml can",
+    "cleaned_name": "Coca Cola 330ml",
+    "brand": "Coca-Cola",
+    "multipack": null,
+    "slug": "coca-cola-330ml",
+    "price": "£1.25",
+    "volume_weight": "330ml",
+    "image": ""
+  },
+  {
+    "original_name": "Red Bull Energy Drink 250ml 4 pack",
+    "cleaned_name": "Red Bull Energy Drink 250ml",
+    "brand": "Red Bull",
+    "multipack": "4 pack",
+    "slug": "red-bull-energy-drink-250ml",
+    "price": "£4.99",
+    "volume_weight": "250ml",
+    "image": ""
+  },
+  {
+    "original_name": "PM £2.00 Walkers Crisps 150g bag",
+    "cleaned_name": "Walkers Crisps 150g",
+    "brand": "Walkers",
+    "multipack": null,
+    "slug": "walkers-crisps-150g",
+    "price": "£2.00",
+    "volume_weight": "150g",
+    "image": ""
+  },
+  {
+    "original_name": "Lucozade Original 500ml bottle",
+    "cleaned_name": "Lucozade Original 500ml",
+    "brand": "Lucozade",
+    "multipack": null,
+    "slug": "lucozade-original-500ml",
+    "price": "£1.50",
+    "volume_weight": "500ml",
+    "image": ""
+  },
+  {
+    "original_name": "6x250ml Fanta Orange multipack",
+    "cleaned_name": "Fanta Orange 250ml",
+    "brand": "Fanta",
+    "multipack": "6x250ml",
+    "slug": "fanta-orange-250ml",
+    "price": "£3.99",
+    "volume_weight": "250ml",
+    "image": ""
+  },
+  {
+    "original_name": "Cadbury Dairy Milk 200g bar",
+    "cleaned_name": "Cadbury Dairy Milk 200g",
+    "brand": "Cadbury",
+    "multipack": null,
+    "slug": "cadbury-dairy-milk-200g",
+    "price": "£2.50",
+    "volume_weight": "200g",
+    "image": ""
+  },
+  {
+    "original_name": "Pepsi Max 2l bottle",
+    "cleaned_name": "Pepsi Max 2l",
+    "brand": "Pepsi",
+    "multipack": null,
+    "slug": "pepsi-max-2l",
+    "price": "£1.75",
+    "volume_weight": "2l",
+    "image": ""
+  },
+  {
+    "original_name": "Monster Energy 500ml can",
+    "cleaned_name": "Monster Energy 500ml",
+    "brand": "Monster",
+    "multipack": null,
+    "slug": "monster-energy-500ml",
+    "price": "£1.99",
+    "volume_weight": "500ml",
+    "image": ""
+  }
+]
+
